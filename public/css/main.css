@@ -1,0 +1,55 @@
+/* public/css/main.css */
+/* Import all component styles */
+@import '../../components/atoms/button/button.css';
+@import '../../components/atoms/input/input.css';
+@import '../../components/atoms/heading/heading.css';
+@import '../../components/atoms/text/text.css';
+@import '../../components/atoms/icon/icon.css';
+
+@import '../../components/molecules/search-box/search-box.css';
+@import '../../components/molecules/product-info/product-info.css';
+@import '../../components/molecules/card-header/card-header.css';
+
+@import '../../components/organisms/header/header.css';
+@import '../../components/organisms/product-card/product-card.css';
+@import '../../components/organisms/product-grid/product-grid.css';
+@import '../../components/organisms/newsletter/newsletter.css';
+@import '../../components/organisms/footer/footer.css';
+
+@import '../../components/templates/home/home.css';
+
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f4f4f4;
+}
+
+/* Utility classes */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Demo section (for component preview) */
+.demo-section {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+    background: white;
+}
+
+.demo-section h3 {
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 1.2rem;
+}

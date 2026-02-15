@@ -1,0 +1,33 @@
+/* components/atoms/icon/icon.css */
+.atom-icon {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+    transition: fill 0.3s;
+}
+
+.atom-icon--small {
+    width: 16px;
+    height: 16px;
+}
+
+.atom-icon--large {
+    width: 32px;
+    height: 32px;
+}
+
+.atom-icon--primary {
+    fill: #007bff;
+}
+
+.atom-icon--secondary {
+    fill: #6c757d;
+}
+
+.atom-icon--clickable {
+    cursor: pointer;
+}
+
+.atom-icon--clickable:hover {
+    opacity: 0.8;
+}

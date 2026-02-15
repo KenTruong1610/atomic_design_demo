@@ -1,0 +1,97 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atomic Design Demo - Trang chủ</title>
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    
+    <style>
+        /* Additional page-specific styles */
+        .dev-tools {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+            z-index: 1000;
+            max-width: 300px;
+        }
+        
+        .dev-tools h4 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .dev-tools button {
+            margin: 5px;
+            padding: 8px 15px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        
+        .dev-tools button:hover {
+            background: #0056b3;
+        }
+        
+        .dev-tools .close {
+            position: absolute;
+            top: 5px;
+            right: 10px;
+            cursor: pointer;
+            font-size: 20px;
+            color: #999;
+        }
+        
+        .dev-tools .close:hover {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div id="app"></div>
+    
+    <!-- Dev Tools (for demonstration) -->
+    <div class="dev-tools" id="devTools">
+        <span class="close" onclick="this.parentElement.style.display='none'">&times;</span>
+        <h4>Atomic Design Dev Tools</h4>
+        <button onclick="showComponentDemo()">Show Component Demo</button>
+        <button onclick="location.reload()">Reset Page</button>
+        <button onclick="console.log('Current Template:', window.currentTemplate)">Log Template</button>
+    </div>
+    
+    <!-- Component demo container -->
+    <div id="componentDemo" style="max-width: 1200px; margin: 20px auto; padding: 20px;"></div>
+    
+    <!-- Scripts -->
+    <!-- Atoms -->
+    <script src="../components/atoms/button/button.js"></script>
+    <script src="../components/atoms/input/input.js"></script>
+    <script src="../components/atoms/icon/icon.js"></script>
+    
+    <!-- Molecules -->
+    <script src="../components/molecules/search-box/search-box.js"></script>
+    
+    <!-- Organisms -->
+    <script src="../components/organisms/header/header.js"></script>
+    <script src="../components/organisms/product-card/product-card.js"></script>
+    <script src="../components/organisms/product-grid/product-grid.js"></script>
+    <script src="../components/organisms/newsletter/newsletter.js"></script>
+    <script src="../components/organisms/footer/footer.js"></script>
+    
+    <!-- Templates -->
+    <script src="../components/templates/home/home.js"></script>
+    
+    <!-- Main -->
+    <script src="js/main.js"></script>
+</body>
+</html>

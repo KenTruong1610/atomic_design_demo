@@ -1,0 +1,35 @@
+/* components/atoms/text/text.css */
+.atom-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.atom-text--small {
+    font-size: 14px;
+}
+
+.atom-text--large {
+    font-size: 18px;
+}
+
+.atom-text--bold {
+    font-weight: 700;
+}
+
+.atom-text--center {
+    text-align: center;
+}
+
+.atom-text--primary {
+    color: #007bff;
+}
+
+.atom-text--success {
+    color: #28a745;
+}
+
+.atom-text--danger {
+    color: #dc3545;
+}

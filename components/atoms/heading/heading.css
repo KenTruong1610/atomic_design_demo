@@ -1,0 +1,39 @@
+/* components/atoms/heading/heading.css */
+.atom-heading {
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.atom-heading--h1 {
+    font-size: 2.5rem;
+}
+
+.atom-heading--h2 {
+    font-size: 2rem;
+}
+
+.atom-heading--h3 {
+    font-size: 1.75rem;
+}
+
+.atom-heading--h4 {
+    font-size: 1.5rem;
+}
+
+.atom-heading--h5 {
+    font-size: 1.25rem;
+}
+
+.atom-heading--h6 {
+    font-size: 1rem;
+}
+
+.atom-heading--light {
+    font-weight: 300;
+}
+
+.atom-heading--center {
+    text-align: center;
+}

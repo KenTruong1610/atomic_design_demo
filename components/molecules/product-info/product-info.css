@@ -1,0 +1,21 @@
+/* components/molecules/product-info/product-info.css */
+.molecule-product-info {
+    padding: 10px 0;
+}
+
+.molecule-product-info .atom-heading {
+    margin-bottom: 5px;
+    font-size: 1.25rem;
+}
+
+.molecule-product-info .atom-text {
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.molecule-product-info .price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #28a745;
+    margin-top: 5px;
+}

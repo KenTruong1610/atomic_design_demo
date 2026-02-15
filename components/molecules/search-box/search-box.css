@@ -1,0 +1,11 @@
+/* components/molecules/search-box/search-box.css */
+.molecule-search-box {
+    display: flex;
+    gap: 10px;
+    max-width: 400px;
+    width: 100%;
+}
+
+.molecule-search-box .atom-input {
+    flex: 1;
+}

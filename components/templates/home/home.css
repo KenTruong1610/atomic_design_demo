@@ -1,0 +1,16 @@
+/* components/templates/home/home.css */
+.template-home {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f4f4f4;
+    min-height: 100vh;
+}
+
+.template-home > * {
+    margin-bottom: 30px;
+}
+
+.template-home > *:last-child {
+    margin-bottom: 0;
+}

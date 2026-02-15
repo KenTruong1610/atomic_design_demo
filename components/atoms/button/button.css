@@ -1,0 +1,44 @@
+/* components/atoms/button/button.css */
+.atom-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.atom-btn--primary {
+    background: #007bff;
+    color: white;
+}
+
+.atom-btn--primary:hover {
+    background: #0056b3;
+}
+
+.atom-btn--secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.atom-btn--secondary:hover {
+    background: #545b62;
+}
+
+.atom-btn--success {
+    background: #28a745;
+    color: white;
+}
+
+.atom-btn--success:hover {
+    background: #218838;
+}
+
+.atom-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

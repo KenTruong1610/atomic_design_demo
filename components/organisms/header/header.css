@@ -1,0 +1,41 @@
+/* components/organisms/header/header.css */
+.organism-header {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.organism-header .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.organism-header .cart-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.organism-header .cart-count {
+    background: #007bff;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+@media (max-width: 768px) {
+    .organism-header {
+        flex-direction: column;
+        text-align: center;
+    }
+}

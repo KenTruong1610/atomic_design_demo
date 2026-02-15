@@ -1,0 +1,33 @@
+/* components/organisms/newsletter/newsletter.css */
+.organism-newsletter {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 60px 40px;
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.organism-newsletter .atom-heading {
+    color: white;
+}
+
+.organism-newsletter .atom-text {
+    color: rgba(255,255,255,0.9);
+}
+
+.organism-newsletter .molecule-search-box {
+    margin: 20px auto;
+}
+
+.organism-newsletter .atom-input {
+    border: none;
+}
+
+.organism-newsletter .atom-btn--primary {
+    background: #28a745;
+}
+
+.organism-newsletter .atom-btn--primary:hover {
+    background: #218838;
+}

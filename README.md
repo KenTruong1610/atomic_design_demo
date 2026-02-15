@@ -10,7 +10,7 @@
 
 ## Atomic Design
 
-We recommend running the project's Storybook to see the atoms, molecules, organisms, templates, and pages (no use for project),
+We recommend running the project's E-com to see the atoms, molecules, organisms, templates, and pages (no use for project).
 
 ## Final Result
 
